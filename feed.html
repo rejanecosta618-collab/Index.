@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feed | Index</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <h2 class="logo">Index</h2>
+    <button id="logoutBtn" class="btn-logout">Sair</button>
+  </nav>
+
+  <div class="feed" id="feed">
+    <h3>Bem-vindo(a) ao Feed 💙</h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed | Index</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2 class="logo">Index</h2>
+    <div class="nav-options">
+      <button class="nav-btn" id="feedBtn">Feed</button>
+      <button class="nav-btn" id="exploreBtn">Explorar</button>
+      <button class="nav-btn" id="messagesBtn">Mensagens</button>
+      <button class="nav-btn" id="notificationsBtn">Notificações</button>
+      <button id="logoutBtn" class="btn-logout">Sair</button>
+    </div>
+  </nav>
+
+  <div class="main-container">
+    <!-- Feed -->
+    <div class="feed" id="feed"></div>
+
+    <!-- Explorar -->
+    <div class="explore" id="explore" style="display:none;">
+      <h3>Explorar</h3>
+      <div class="explore-grid" id="exploreGrid"></div>
+    </div>
+
+    <!-- Mensagens -->
+    <div class="messages" id="messages" style="display:none;">
+      <h3>Mensagens</h3>
+      <ul id="chatList"></ul>
+    </div>
+
+    <!-- Notificações -->
+    <div class="notifications" id="notifications" style="display:none;">
+      <h3>Notificações</h3>
+      <ul id="notificationList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
